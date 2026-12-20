@@ -1,5 +1,7 @@
 # 安装与验证
 
+**简体中文** · [English](install.en.md) · [项目许可](../LICENSE.md)
+
 [首页](../README.md) · [操作手册](../gx784/README.md) · [打印说明](../enclosure/README.md) · [V0.5.9 下载页](https://github.com/ShengZhou-dev/ex30-r3-dashboard/releases/tag/v0.5.9)
 
 ## 1. 核对板卡并备份

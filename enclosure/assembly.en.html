@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>R3 enclosure · Printing and assembly</title>
+<style>
+*{box-sizing:border-box}html{background:#eff2f4;color:#182529;font:16px/1.66 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif}body{margin:3rem auto;max-width:1060px;padding:0 16px}article{background:white;border-top:5px solid #107067;padding:clamp(18px,5vw,62px)}h1,h2,h3,p,figure{margin:0 0 .65em}h1{font-size:clamp(29px,4.6vw,47px);line-height:1.18;letter-spacing:-1px}h2{font-size:1.45rem;line-height:1.4}h3{font-size:1.1rem}header>span,section>span{display:block;color:#117166;font-weight:650;letter-spacing:.1em;font-size:14px;margin-bottom:.75em}strong{color:#0a6056}small,figcaption,footer{color:#52616b;font-size:.87rem}img{display:block;width:100%;height:auto}figcaption{margin-top:.65em}section{padding:1.6rem 0;border-top:1px solid #cfd7d8}header{margin-bottom:1.6rem}header img{margin-top:1.5rem}a{color:#0c665e;text-underline-offset:4px;text-decoration-thickness:1px}table{border-collapse:collapse;width:100%;margin:1rem 0;font-variant-numeric:tabular-nums}th,td{padding:.65rem .45rem;border-bottom:1px solid #d8e0e2;text-align:left}th{font-size:.85rem;color:#4a575f;background:#f4f6f7}td:first-child{font-weight:600}li{padding-left:.2em;margin-bottom:.65rem}li::marker{color:#147362;font-weight:bold}ol{padding-left:1.25em}.cols{display:grid;grid-template-columns:1fr 1fr;gap:1.8rem;align-items:center}.cols p:last-child{margin-bottom:0}footer{padding-top:1em;border-top:1px solid #cfd7d8}code{overflow-wrap:anywhere}aside{padding:.8em 1em;background:#f0f6f5;border-left:3px solid #147362}figure{break-inside:avoid} @media(max-width:700px){html{font-size:15px}body{margin:0 auto;padding:0}.cols{grid-template-columns:1fr;gap:.7rem}td,th{padding:.55em .27em}table{font-size:13px}}@page{size:A4;margin:15mm} @media print{html{font-size:10.5pt;background:white}body{padding:0;margin:0}article{padding:12pt 0}header img{max-width:88%;margin:1em auto}section{padding:1em 0}.cols{gap:1.2em;grid-template-columns:1fr 1fr}.page{break-before:page}a{color:#13433c}*{print-color-adjust:exact}h2,h3{break-after:avoid}}
+nav{font-size:.94rem;margin-bottom:1em}td,th{overflow-wrap:anywhere}@media print{nav{display:none}}</style></head><body>
+<article>
+<header>
+<nav><a href="打印与装配.html" lang="zh-CN">简体中文</a> · <strong>English</strong></nav>
+<span>EX30 / GX784 · ESP32P4X_AIBox R3</span>
+<h1>7.84-inch dashboard enclosure</h1>
+<p>The bezel covers the silver border. The rear tray supports the metal frame and clips into the bezel at eight points. Leave the controller board in its original position. The assembled case measures approximately 215.4 × 77.0 × 20.0 mm.</p>
+<figure><img src="images/front.png" alt="Rendered R3 dashboard in its black case"><figcaption>Viewed from the front, the display flex wraps around the left edge. The USB-C cable enters at the lower right. The display shows simulated data.</figcaption></figure>
+</header>
+<section>
+<span>01 / SLICING</span>
+<h2>Print the right-hand fit check first</h2>
+<p>Each 3MF contains the front bezel (A) and rear tray (B) in print orientation. Keep the objects separate and import at 100% scale in millimeters. Select your own printer, build plate and filament.</p>
+<table>
+<thead><tr><th>Model</th><th>Part length</th><th>Filament per set</th><th>Print time</th></tr></thead>
+<tbody>
+<tr><td><a href="R3-FitCheck.3mf">Fit check</a></td><td>104.7 mm</td><td>~32 g</td><td>1 h 22 min</td></tr>
+<tr><td><a href="R3-Full.3mf">Full case</a></td><td>215.4 mm</td><td>~93 g</td><td>3 h 25 min</td></tr>
+</tbody>
+</table>
+<p>Estimates use Bambu Studio 2.1.0.59, an A1 with a 0.4 mm nozzle, generic PETG and textured PEI. Reference settings are 0.20 mm layers, four walls, five top and bottom layers, 20% infill, no supports or brim and 10 mm between parts. The 3MF files store only geometry and placement.</p>
+<aside>The front of the bezel and the flat mounting surface of the tray both face the bed. The bed texture transfers to those surfaces. For a smooth finish, use a compatible smooth plate and the matching slicer settings.</aside>
+</section>
+<section class="page">
+<span>02 / FIT CHECK</span>
+<div class="cols"><div>
+<h2>Test the actual cable and buttons</h2>
+<p>Disconnect power. Support the whole panel on a soft pad. Seat the test bezel at the right end, then gently fit the test tray. Check clearance around the board, buttons and flex. The plug should seat fully without lateral pressure.</p>
+<p>The shared opening measures about <strong>50 × 11.2 mm</strong>. It extends 28–78 mm left from the right edge of the bare panel. Port and button positions are approximate. The open-backed test pieces are for checking fit only.</p>
+</div><figure><img src="images/test.png" alt="Short test bezel and open-backed test tray"></figure></div>
+<figure><img src="images/ports.png" alt="Bottom port opening and the two USB-C sockets"><figcaption>Check that the opening clears the plug housing. Confirm the UART label on the board before connecting power.</figcaption></figure>
+</section>
+<section>
+<span>03 / ASSEMBLY</span>
+<div class="cols">
+<figure><img src="images/parts.png" alt="Full rear tray above the bezel, oriented for printing"><figcaption>Tray B is above bezel A. Align their notches when closing the case.</figcaption></figure>
+<div>
+<h2>Press only around the rim</h2>
+<ol>
+<li>Clean up stringing and burrs. Lay bezel A face down, then lower the display into the recess face down. Seat the flex in the relief at the left end.</li>
+<li>Turn over tray B and align the USB-C opening. Check all four sides, then engage the clips one at a time. Stop if there is resistance. Keep pressure off the display and PCB.</li>
+<li>Power on and inspect the corners and silver border. For slight play, add thin soft pads on the wide supporting ledges only. Avoid the glass, PCB and flex.</li>
+<li>Unplug before opening. Use a thin plastic pick at the two shallow bottom slots, then release the clips along the long edges.</li>
+</ol></div></div>
+</section>
+<section class="page">
+<span>04 / MOUNTING</span>
+<h2>Check the mount against the flat back</h2>
+<figure><img src="images/rear.png" alt="Rear mounting surface with a cable opening along the bottom"><figcaption>The 2.4 mm rear wall has beveled edges and a flat central area that accommodates a 208 × 70 mm rectangle. The release slots sit along the bottom.</figcaption></figure>
+<p>Check the position and cable route, then clean the back. If using a magnetic mount, attach the metal strip as directed by the adhesive supplier. Check that the mount supports the case without straining the cable. Verify temperature ratings for the print and adhesive. Keep clear of sight lines, controls and airbags. This design has not undergone automotive heat, vibration or crash testing.</p>
+</section>
+<section>
+<h2>Dimensions and editable files</h2>
+<p>The model assumes a 206.18 × 67.80 × 4.60 mm panel, 0.36 mm clearance on each side of the locating recess and a 5.0 mm gap between ledge and bezel. The active area is 190.08 × 59.40 mm. The flared window measures 191.50 × 60.60 mm at the glass. Its center sits 0.23 mm right and 0.35 mm below the center of the panel outline.</p>
+<p>From the display face to the inner back wall there is 15.6 mm. An assembly about 13 mm thick leaves roughly 2.6 mm nominal clearance. Check the tallest components, buttons and flex on your unit.</p>
+<p>Individual meshes are in <code>STL</code>. The <a href="CAD/R3-Full-A-Bezel.step">bezel</a> and <a href="CAD/R3-Full-B-Tray.step">tray</a> STEP files share assembly coordinates. Copy the whole enclosure folder before running the <a href="CAD/r3_case.py">parametric generator</a> to change dimensions, clips or clearance.</p>
+</section>
+<footer>The CAD checks cover closed solids, assembly clearance and slicing. The renders illustrate the panel and ports. <a href="https://github.com/ShengZhou-dev/ex30-r3-dashboard">ShengZhou-dev · EX30 R3</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">Guide and illustrations · CC BY-SA 4.0</a> · <a href="https://github.com/ShengZhou-dev/ex30-r3-dashboard/blob/main/enclosure/NOTICE.md">Design and source · CERN-OHL-W 2.0</a></footer>
+</article></body></html>

@@ -1,5 +1,7 @@
 # EX30 副仪表 · 7.84 英寸 R3
 
+**简体中文** · [English](README.en.md) · [项目许可](LICENSE.md)
+
 在方向盘前方增加一块横屏。左侧显示车速和航向，中间可以看 EX30 车图、位置地图或车速历史，右侧同时显示电池净功率、瞬时电耗和电量。R3 通过蓝牙分别连接 vLinker MC+ 和 iPhone，手机关掉发送后，R3 仍能单独显示已连接的 MC+ 读数。
 
 [下载 V0.5.9](https://github.com/ShengZhou-dev/ex30-r3-dashboard/releases/tag/v0.5.9) · [固件与 iPhone 安装](docs/install.md) · [外壳打印](enclosure/README.md) · [按键与 App 使用](gx784/README.md)
@@ -55,6 +57,14 @@
 | [enclosure](enclosure) | 3MF、STL、STEP、参数化 CAD 源码和装配图 |
 | [tools](tools) | 模拟画面、离线测试和镜像检查工具 |
 
-[编译与验证](docs/install.md) · [组件来源与许可说明](THIRD_PARTY.md)
+## 许可与署名
+
+| 内容 | 许可证 |
+| --- | --- |
+| R3 固件、EX30 GPS、软件工具和测试 | [MPL 2.0](licenses/MPL-2.0.txt) |
+| 3D 打印外壳、STEP、STL、3MF 和建模脚本 | [CERN-OHL-W 2.0](enclosure/NOTICE.md) |
+| 原创说明文档与装配图 | [CC BY-SA 4.0](licenses/CC-BY-SA-4.0.txt) |
+
+分发源码、固件或打印件前，请查看[许可范围与署名方式](LICENSE.md)和[第三方许可](THIRD_PARTY.md)。
 
 提交问题时请注明板卡丝印、固件版本、App 版本和复现步骤。请先遮挡地图位置、蓝牙地址、配对码和车牌，不要上传整片 Flash 备份或签名资料。

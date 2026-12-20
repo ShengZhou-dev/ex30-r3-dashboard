@@ -4,9 +4,10 @@
 <title>R3 横屏外壳 · 打印与装配</title>
 <style>
 *{box-sizing:border-box}html{background:#eff2f4;color:#182529;font:16px/1.66 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif}body{margin:3rem auto;max-width:1060px;padding:0 16px}article{background:white;border-top:5px solid #107067;padding:clamp(18px,5vw,62px)}h1,h2,h3,p,figure{margin:0 0 .65em}h1{font-size:clamp(29px,4.6vw,47px);line-height:1.18;letter-spacing:-1px}h2{font-size:1.45rem;line-height:1.4}h3{font-size:1.1rem}header>span,section>span{display:block;color:#117166;font-weight:650;letter-spacing:.1em;font-size:14px;margin-bottom:.75em}strong{color:#0a6056}small,figcaption,footer{color:#52616b;font-size:.87rem}img{display:block;width:100%;height:auto}figcaption{margin-top:.65em}section{padding:1.6rem 0;border-top:1px solid #cfd7d8}header{margin-bottom:1.6rem}header img{margin-top:1.5rem}a{color:#0c665e;text-underline-offset:4px;text-decoration-thickness:1px}table{border-collapse:collapse;width:100%;margin:1rem 0;font-variant-numeric:tabular-nums}th,td{padding:.65rem .45rem;border-bottom:1px solid #d8e0e2;text-align:left}th{font-size:.85rem;color:#4a575f;background:#f4f6f7}td:first-child{font-weight:600}li{padding-left:.2em;margin-bottom:.65rem}li::marker{color:#147362;font-weight:bold}ol{padding-left:1.25em}.cols{display:grid;grid-template-columns:1fr 1fr;gap:1.8rem;align-items:center}.cols p:last-child{margin-bottom:0}footer{padding-top:1em;border-top:1px solid #cfd7d8}code{overflow-wrap:anywhere}aside{padding:.8em 1em;background:#f0f6f5;border-left:3px solid #147362}figure{break-inside:avoid} @media(max-width:700px){html{font-size:15px}body{margin:0 auto;padding:0}.cols{grid-template-columns:1fr;gap:.7rem}td,th{padding:.55em .27em}table{font-size:13px}}@page{size:A4;margin:15mm} @media print{html{font-size:10.5pt;background:white}body{padding:0;margin:0}article{padding:12pt 0}header img{max-width:88%;margin:1em auto}section{padding:1em 0}.cols{gap:1.2em;grid-template-columns:1fr 1fr}.page{break-before:page}a{color:#13433c}*{print-color-adjust:exact}h2,h3{break-after:avoid}}
-</style></head><body>
+nav{font-size:.94rem;margin-bottom:1em}td,th{overflow-wrap:anywhere}@media print{nav{display:none}}</style></head><body>
 <article>
 <header>
+<nav><strong>简体中文</strong> · <a href="assembly.en.html" lang="en">English</a></nav>
 <span>EX30　/　GX784　·　ESP32P4X_AIBox R3</span>
 <h1>7.84 英寸横屏外壳</h1>
 <p>前框遮住银边，后托撑在屏幕金属边框上。两件用 8 处卡扣连接，ESP 板留在原来的粘贴位置。整机外形约 215.4 × 77.0 × 20.0 毫米。</p>
@@ -60,5 +61,5 @@
 <p>屏幕正面到背板内壁共 15.6 mm。按已粘连总厚约 13 mm 估计，贴至前框时名义余量约 2.6 mm。板子、按键和排线最高处请以试装为准。</p>
 <p>单件 STL 在 <code>STL</code> 文件夹。<a href="CAD/R3-Full-A-Bezel.step">前框</a>和<a href="CAD/R3-Full-B-Tray.step">后托</a> STEP 文件使用同一装配坐标系。<a href="CAD/r3_case.py">参数化源码</a>可调整开口、深度、卡扣和配合间隙。若要重建，请先复制整个文件夹，在副本内运行，避免覆盖原模型。</p>
 </section>
-<footer>本版按屏幕尺寸图和实物视频设计。已验证实体封闭、装配间隙和双件切片。渲染中的屏幕、接口及元件只用于展示。</footer>
+<footer>本版按屏幕尺寸图和实物视频设计。已验证实体封闭、装配间隙和双件切片。渲染中的屏幕、接口及元件只用于展示。 <a href="https://github.com/ShengZhou-dev/ex30-r3-dashboard">ShengZhou-dev · EX30 R3</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">指南与装配图 · CC BY-SA 4.0</a> · <a href="https://github.com/ShengZhou-dev/ex30-r3-dashboard/blob/main/enclosure/NOTICE.md">外壳设计与源码 · CERN-OHL-W 2.0</a></footer>
 </article></body></html>

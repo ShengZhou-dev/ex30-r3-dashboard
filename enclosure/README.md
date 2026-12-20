@@ -1,10 +1,12 @@
 # R3 卡扣式外壳
 
-[返回项目](../README.md) · [下载打印套件](https://github.com/ShengZhou-dev/ex30-r3-dashboard/releases/download/v0.5.9/R3-Case-Print-Kit.zip) · [试装 3MF](R3-FitCheck.3mf) · [完整 3MF](R3-Full.3mf) · [STEP 与源码](CAD)
+**简体中文** · [English](README.en.md) · [项目许可](../LICENSE.md)
+
+[外壳许可](NOTICE.md) · [返回项目](../README.md) · [下载打印套件](https://github.com/ShengZhou-dev/ex30-r3-dashboard/releases/download/v0.5.9/R3-Case-Print-Kit.zip) · [试装 3MF](R3-FitCheck.3mf) · [完整 3MF](R3-Full.3mf) · [STEP 与源码](CAD)
 
 ![前框及后托的打印朝向](images/parts.png)
 
-上方是 B 后托，下方是 A 前框。两个零件用八处卡扣连接。3MF 包含两个独立物体，保留毫米单位、100% 比例和原来的打印朝向。也可以用 [STL 单件](STL)。下载套件后解压，在浏览器打开 `打印与装配.html` 即可离线查看图文说明。
+上方是 B 后托，下方是 A 前框。两个零件用八处卡扣连接。3MF 包含两个独立物体，保留毫米单位、100% 比例和原来的打印朝向。也可以用 [STL 单件](STL)。下载套件后解压，在浏览器打开 `打印与装配.html` 即可离线查看图文说明。[当前源码](https://github.com/ShengZhou-dev/ex30-r3-dashboard/archive/refs/heads/main.zip)还包含英文离线指南 `enclosure/assembly.en.html`。
 
 ## 先量尺寸
 
@@ -39,8 +41,9 @@ python3.12 -m venv .venv-case
 . .venv-case/bin/activate
 python -m pip install numpy trimesh==5.2.5 cadquery-ocp-novtk==8.0.1.1.0
 mkdir -p .work
-cp -R enclosure .work/case-copy
-python .work/case-copy/CAD/r3_case.py
+CASE_COPY=$(mktemp -d .work/case-copy.XXXXXX)
+cp -R enclosure/. "$CASE_COPY/"
+python "$CASE_COPY/CAD/r3_case.py"
 ```
 
 脚本会检查实体有效性、装配干涉和网格封闭性。调整参数后，请重新打印试装件复核。
