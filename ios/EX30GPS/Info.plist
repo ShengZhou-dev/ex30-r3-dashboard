@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleDevelopmentRegion</key><string>$(DEVELOPMENT_LANGUAGE)</string>
+    <key>CFBundleDisplayName</key><string>EX30 GPS</string>
+    <key>CFBundleExecutable</key><string>$(EXECUTABLE_NAME)</string>
+    <key>CFBundleIdentifier</key><string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+    <key>CFBundleInfoDictionaryVersion</key><string>6.0</string>
+    <key>CFBundleName</key><string>$(PRODUCT_NAME)</string>
+    <key>CFBundlePackageType</key><string>$(PRODUCT_BUNDLE_PACKAGE_TYPE)</string>
+    <key>CFBundleShortVersionString</key><string>0.5.8</string>
+    <key>CFBundleVersion</key><string>9</string>
+    <key>UILaunchScreen</key><dict/>
+    <key>NSBluetoothAlwaysUsageDescription</key><string>通过蓝牙同步时间并发送车速、方向和可选的地图，切换配对副仪表的页面、亮度和 MC+ 连接状态。</string>
+    <key>NSLocationWhenInUseUsageDescription</key><string>连接副仪表后读取车速、行驶方向和当前位置，供日出日落自动换色、仪表与可选的苹果地图显示。</string>
+    <key>NSMotionUsageDescription</key><string>GPS 短时中断时使用加速度和手机姿态估算车速。</string>
+    <key>UIBackgroundModes</key>
+    <array><string>location</string><string>bluetooth-central</string></array>
+</dict>
+</plist>

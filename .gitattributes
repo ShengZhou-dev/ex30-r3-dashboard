@@ -1,0 +1,7 @@
+*.sh text eol=lf
+*.stl binary
+*.3mf binary
+*.step -text -diff linguist-generated
+*.inc linguist-generated
+assets/fonts/OFL.txt -whitespace
+licenses/* -whitespace
